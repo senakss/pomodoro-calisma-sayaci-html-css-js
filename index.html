@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Çalışma Sayacı</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <main class="kutu">
+        <h1>Pomodoro Sayacı</h1>
+        <div id="sure" class="sayac">25:00</div>
+        <div class="butonlar">
+            <button onclick="baslat()">Başlat</button>
+            <button onclick="durdur()" class="ikincil">Durdur</button>
+            <button onclick="sifirla()" class="ikincil">Sıfırla</button>
+        </div>
+        <p id="ozet">Tamamlanan Oturum: 0</p>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>
